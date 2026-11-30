@@ -1,19 +1,18 @@
-# Hallo, ich bin Eduard 👋
+# Eduard Meister 👋
 
-Angehender Softwareentwickler mit Schwerpunkt **Frontend, Backend und KI**.
-Aktuell in berufsbegleitender Weiterbildung bei der Developer Akademie (seit 10/2026).
+**Angehender Softwareentwickler | Frontend · Backend · KI**
 
-## Was mich antreibt
-Ich möchte Software bauen, die Menschen im Alltag wirklich hilft,
-zum Beispiel beim Verstehen von Behördenbriefen.
+Ich komme aus der Praxis: Nach vielen Jahren als Fahrer und stellvertretender Teamleiter bilde ich mich seit Oktober 2026 berufsbegleitend bei der Developer Akademie zum Softwareentwickler weiter.
 
-## Woran ich arbeite
+## Mein Ziel
+Software entwickeln, die Menschen im Alltag spürbar entlastet und komplizierte Dinge einfach macht.
+
+## Aktuelle Projekte
 - **Behörden-Übersetzer:** erklärt Amtsbriefe in einfacher Sprache und mehreren Sprachen, mit Fristen-Erkennung und Schwärzung persönlicher Daten
-- **Overlord Malakor:** ein sprechender Fantasy-Overlord als Webseite mit Gemini-API
+- Mein Portfolio ist im Aufbau, weitere Projekte folgen bald.
 
 ## Tech
 HTML · CSS · JavaScript · VS Code
 
 ## Kontakt
-📧 eduard-meister@outlook.de
-📍 Raum Fulda
+📧 eduard-meister@outlook.de · 📍 Raum Fulda
